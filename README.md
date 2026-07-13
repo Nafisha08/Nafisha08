@@ -14,7 +14,7 @@
   <a href="mailto:nafishaaslam2@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/Nafisha08">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
@@ -112,11 +112,11 @@ Bachelor's Degree — Computer Science / Engineering background
 
 🔹 **Project Name**
 Short one-line description of what it does and tech used.
-🔗 https://github.com/YOUR_GITHUB_USERNAME/project-repo
+🔗 https://github.com/Nafisha08/project-repo
 
 🔹 **Project Name**
 Short one-line description of what it does and tech used.
-🔗 https://github.com/YOUR_GITHUB_USERNAME/project-repo
+🔗 https://github.com/Nafisha08/project-repo
 
 ---
 
@@ -136,12 +136,12 @@ Short one-line description of what it does and tech used.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Nafisha08&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://streak-stats.demolab.com/?user=Nafisha08&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nafisha08&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 </p>
 
 ---
